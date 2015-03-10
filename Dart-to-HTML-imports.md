@@ -69,27 +69,27 @@ it is still possible to do this by following a pattern of indirection with 2
 HTML files:
 
   * **my\_element.dart**:
-    ```dart
-    // Users can consume <my-element> by importing this from Dart.
-    @HtmlImport('my_element_nodart.html')
-    library my_element;
-    ...
-    ```
+```dart
+// Users can consume <my-element> by importing this from Dart.
+@HtmlImport('my_element_nodart.html')
+library my_element;
+...
+```
 
   * **my\_element.html**:
-    ```html
-    <!-- Users can consume <my-element> in HTML by importing
-         this file from their HTML files. -->
-    <link rel="import" href="my_element_nodart.html>
-    <script type="application/dart" src="my_element.dart"></script>
-   ```
+```html
+<!-- Users can consume <my-element> in HTML by importing
+     this file from their HTML files. -->
+<link rel="import" href="my_element_nodart.html>
+<script type="application/dart" src="my_element.dart"></script>
+```
 
   * **my\_element_nodart.html**:
-    ```html
-    <!-- This file contains the actual definition of the element,
-         but it doesn't include any Dart script tags -->
-    <polymer-element name="my-element">...</polymer-element>
-    ```
+```html
+<!-- This file contains the actual definition of the element,
+     but it doesn't include any Dart script tags -->
+<polymer-element name="my-element">...</polymer-element>
+```
 
 
 ## Implementation
@@ -117,6 +117,8 @@ The transformation algorithm is as follows:
   * Resolve the URI for the annotation, and add the corresponding
     `<link rel="import">` on the HTML file
   * repeat for each HTML file in the project.
+
+
 
 
 [1]: https://github.com/dart-lang/polymer-dart/wiki/Declarative-initializers
