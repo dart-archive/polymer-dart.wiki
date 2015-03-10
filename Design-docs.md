@@ -1,1 +1,0 @@
-Here you'll find design docs related to polymer.dart
