@@ -277,7 +277,7 @@ entrypoint that bootstraps the initialization of the application. This can be
 implemented in a similar fashion as we do in polymer.dart (a subset of
 `script_compactor.dart`).
 
-[1]: https://github.com/dart-lang/polymer-dart/wiki/TBD.md
-[2]: https://github.com/dart-lang/polymer-dart/wiki/TBD.md
-[3]: https://github.com/dart-lang/polymer-dart/wiki/TBD.md
+[1]: https://github.com/dart-lang/polymer-dart/wiki/Transparently-consume-material-elements-in-Dart
+[2]: https://github.com/dart-lang/polymer-dart/wiki/Initialization-from-HTML
+[3]: https://github.com/dart-lang/polymer-dart/wiki/Dart-to-HTML-imports
 [4]: https://github.com/dart-lang/smoke/blob/f3ddaee2216d07e8ff1994b90cf350d0cfed3052/lib/smoke.dart#L9
