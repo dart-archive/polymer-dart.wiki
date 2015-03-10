@@ -5,6 +5,7 @@ HTML imports from Dart code. This proposal relies on an existing proposal to add
 an [initialization package][1].
 
 ## Motivation
+
 We'd like to integrate HTML Imports and Dart imports, so people can use custom
 elements, and any HTML files those elements depend on will be transitively
 imported. This will allow developers of custom elements to encapsulate the use
@@ -68,7 +69,6 @@ it is still possible to do this by following a pattern of indirection with 2
 HTML files:
 
   * **my\_element.dart**:
-
     ```dart
     // Users can consume <my-element> by importing this from Dart.
     @HtmlImport('my_element_nodart.html')
@@ -117,6 +117,3 @@ The transformation algorithm is as follows:
   * Resolve the URI for the annotation, and add the corresponding <link
     rel="import"> on the HTML file
   * repeat for each HTML file in the project.
-
-
-[1]: https://github.com/dart-lang/polymer-dart/wiki/Declarative-initializers
