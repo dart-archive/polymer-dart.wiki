@@ -114,6 +114,8 @@ The transformation algorithm is as follows:
   * Find all Dart script tags in a given HTML file
   * Traverse the import graph on each Dart script tag and find any `@HtmlImport`
     annotation.
-  * Resolve the URI for the annotation, and add the corresponding <link
-    rel="import"> on the HTML file
+  * Resolve the URI for the annotation, and add the corresponding
+    `<link rel="import">` on the HTML file
   * repeat for each HTML file in the project.
+
+[1]: https://github.com/dart-lang/polymer-dart/wiki/Declarative-initializers
