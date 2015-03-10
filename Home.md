@@ -1,1 +1,1 @@
-Welcome to the polymer-dart wiki!
+Here you'll find a collection of design documents related to polymer.dart.
