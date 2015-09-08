@@ -34,7 +34,7 @@ work in some cases. If you want to share behavior between elements it is
 recommended that you encapsulate the shared logic in a [behavior](#behaviors),
 which is a special type of mixin class.
 
-### Define a custom constructor {#custom-constructor}
+### Define a custom constructor<a id="custom-constructor"></a>
 
 If you want users of your element to be able to do `new MyElement()`, you can
 do that by simply making a factory constructor which calls
