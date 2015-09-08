@@ -11,6 +11,7 @@ Developer Guide (>0.16.0)
 * [Behaviors](https://github.com/dart-lang/polymer-dart/wiki/behaviors)
 * [Utility Functions](https://github.com/dart-lang/polymer-dart/wiki/utility-functions)
 * [Global Settings](https://github.com/dart-lang/polymer-dart/wiki/global-settings)
+* [Experimental Features](https://github.com/dart-lang/polymer-dart/wiki/experimental)
 
 Design documents
 * [Transparently consume material elements in Dart][0]
