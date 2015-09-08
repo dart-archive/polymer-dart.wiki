@@ -58,7 +58,7 @@ main() async {
 }
 ```
 
-### Extend native HTML elements {#type-extension}
+### Extend native HTML elements
 
 Polymer currently only supports extending native HTML elements (for example,
 `input`, or `button`, as opposed to extending other custom elements, which will
