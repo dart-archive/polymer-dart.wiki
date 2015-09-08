@@ -239,7 +239,8 @@ class XCustom extends PolymerElement {
 Results in:
 
 ```html
-<x-custom string-attribute="Value" boolean-attribute tabindex="0"></x-custom>
+<x-custom string-attribute="Value" boolean-attribute tabindex="0">
+</x-custom>
 ```
 
 **Note:** The `class` attribute can't be configured using `hostAttributes`.
