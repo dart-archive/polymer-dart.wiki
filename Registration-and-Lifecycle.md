@@ -102,7 +102,7 @@ To use a type-extension element in markup, use the _native_ tag and add an
 <input is="my-input">
 ```
 
-## Lifecycle callbacks {#lifecycle-callbacks}
+## Lifecycle callbacks
 
 Polymer elements can contain all the standard Custom Element lifecycle
 callbacks:
@@ -139,7 +139,7 @@ class MyElement extends PolymerElement {
 }
 ```
 
-### Ready callback and local DOM initialization {#ready-method} 
+### Ready callback and local DOM initialization
 
 The `ready` callback is called when an element's local DOM is ready.
 
@@ -166,7 +166,7 @@ Within a given tree, `ready` is generally called in _document order_, but you sh
 rely on the ordering of initialization callbacks between sibling elements, or between 
 a host element and its light DOM children.
 
-### Initialization order {#initialization-order}
+### Initialization order
 
 The element's basic initialization order is:
 
@@ -209,7 +209,7 @@ because it gets invokes as part of the `polymerCreated()` call inside of the
 `PolymerElement.created()` constructor, which runs before your custom element
 constructor.
 
-## Static attributes on host {#host-attributes}
+## Static attributes on host
 
 If a custom elements needs HTML attributes set on it at create-time, these may
 be declared in a `hostAttributes` static field of your class. This takes a map
@@ -245,7 +245,7 @@ Results in:
 **Note:** The `class` attribute can't be configured using `hostAttributes`.
 {: .alert .alert-error }
 
-## Behaviors {#behaviors}
+## Behaviors
 
 Elements can share code in the form of _behaviors_, which can define 
 properties, lifecycle callbacks, event listeners, and other features.
