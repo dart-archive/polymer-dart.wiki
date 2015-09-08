@@ -40,7 +40,7 @@ elements. (There is a [special attribute binding syntax](#annotated-attribute-bi
 those cases where you want to bind to an attribute value.)
 
 Attribute names are mapped to property names as described in [Property name to
-attribute name mapping](properties.html#property-name-to-attribute-name-mapping). To
+attribute name mapping](properties#property-name-to-attribute-name-mapping). To
 bind to camel-case properties of elements, use dash-case in the attribute name.
 For example:
 
@@ -361,7 +361,7 @@ following ways:
     provides the required notification to elements with registered interest.
 
 **Note:** These requirements are identical to the requirements for 
-[sub-property change observers](properties.html#observing-path-changes), which use
+[sub-property change observers](properties#observing-path-changes), which use
 the same notification system.
 
 Path bindings are distinct from property bindings in a subtle way:
@@ -531,9 +531,9 @@ Arguments to computing functions may be _dependent properties_, which include
 any of argument types supported by the `@Observe` object:
 
 *   simple properties on the current scope
-*   [paths to subproperties](properties.html#observing-path-changes)
-*   [paths with wildcards](properties.html#deep-path-observation)
-*   [paths to array splices](properties.html#list-observation)
+*   [paths to subproperties](properties#observing-path-changes)
+*   [paths with wildcards](properties#deep-path-observation)
+*   [paths to array splices](properties#list-observation)
 
 For each type of dependent property, the argument _received_ by the computing function is the
 same as that passed to an observer. 
@@ -543,7 +543,7 @@ So each dependent properties should be initialized to a non-`null` value) to ens
 the function value is computed.
 
 A computed binding's dependent properties are interpreted relative to the current 
-_binding scope_. For example, inside a [template repeater](templates.html#dom-repeat),
+_binding scope_. For example, inside a [template repeater](data-binding-helper-elements#dom-repeat),
 a dependent property could refer to the current `item`.
 
 For an example computed binding using a path with a wildcard, see [Binding to array items](#binding-to-array-items).
@@ -683,7 +683,7 @@ As opposed to:
 ```
 
 Attribute bindings are always one-way, host-to-child. Values are serialized according to 
-the value's _current_ type, as described for [attribute serialization](properties.html#attribute-serialization).
+the value's _current_ type, as described for [attribute serialization](properties#attribute-serialization).
 
 Again, as values must be serialized to strings when binding to attributes, it is
 always more performant to use property binding for pure data propagation.
