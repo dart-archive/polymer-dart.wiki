@@ -1,6 +1,3 @@
-
-## Utility Functions
-
 All Polymer elements mix in the `PolymerBase` and `PolymerMixin` classes, which 
 provide a set of useful convenience functions for instances to use.
 
