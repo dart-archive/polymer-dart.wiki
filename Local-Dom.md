@@ -108,7 +108,7 @@ method:
 
 `$$` returns the first node in the local DOM that matches <code><var>selector</var></code>.
 
-## DOM distribution {#dom-distribution}
+## DOM distribution
 
 To support composition of an element's light DOM with its local DOM, Polymer
 supports the `<content>` element. The `<content>` element provides an insertion
