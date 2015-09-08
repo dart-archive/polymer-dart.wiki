@@ -19,14 +19,23 @@ Example:
 class XCustom extends PolymerElement {
   XCustom.created() : super.created():
   
-  @property
+  @Property(observer: `userChanged`)
   String user;
   
-  @property
+  @Property(reflectToAttribute: true)
   bool isHappy;
   
   @Property(notify: true)
   num get count;
+
+  @Property(computed: 'computeUserMessage(user, isHappy)')
+  String userMessage;
+  
+  @eventHandler
+  void userChanged(String newUser, String oldUser) { ... }
+
+  @eventHandler(String user, bool isHappy) =>
+    '$user is{isHappy ? ' not' : ''} happy';
 }
 ```
 
