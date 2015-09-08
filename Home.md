@@ -16,9 +16,9 @@
 
 ## Past design docs	
 * [Transparently consume material elements in Dart][0]		
-* [Declarative initialization][1]		
-* [Initialization from HTML][2]		
-* [Dart-to-HTML imports][3]		
+  * [Declarative initialization][1]		
+  * [Initialization from HTML][2]		
+  * [Dart-to-HTML imports][3]		
 	
 [0]: https://github.com/dart-lang/polymer-dart/wiki/Transparently-consume-material-elements-in-Dart		
 [1]: https://github.com/dart-lang/polymer-dart/wiki/Declarative-initializers		
