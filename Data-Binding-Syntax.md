@@ -1,4 +1,70 @@
+Data binding binds a property or sub-property of a custom element (the _host element_) to 
+a property or attribute of an element in its local DOM (the _child_ or _target element_).
 
+A binding is created with a binding _annotation_ in the host element's local DOM template:
+
+```html
+<dom-module id="host-element">
+  <template>
+    <child-element name="{{myName}}"></child-element>  
+  </template>
+</dom-module>
+```
+
+
+## Binding annotations
+
+A binding annotation consists of a property name or subproperty name enclosed
+in curly brackets (`{{}}`) or square brackets (`[[]]`).
+
+*  Square brackets (`[[]]`) create _one-way bindings_. Data flow is 
+   downward, host-to-child, and the binding **never** modifies the host property.
+
+*  Curly brackets (`{{}}`) create _automatic bindings_. Data flow is 
+   one-way or two-way, depending whether the target property is configured
+   for two-way binding.
+
+To bind to a child property, specify the attribute name that corresponds to the
+property, with an annotation as the attribute value:
+
+```html
+<child-element name="{{myName}}"></child-element>  
+```
+
+This example binds the child element's `name` property to the host element's
+`myName` property.
+
+While HTML attributes are used to specify bindings, values are
+assigned directly to JavaScript properties, **not** to the HTML attributes of the
+elements. (There is a [special attribute binding syntax](#annotated-attribute-binding) for
+those cases where you want to bind to an attribute value.)
+
+Attribute names are mapped to property names as described in [Property name to
+attribute name mapping](properties.html#property-name-to-attribute-name-mapping). To
+bind to camel-case properties of elements, use dash-case in the attribute name.
+For example:
+
+```html
+<user-view first-name="{{managerName}}"></user-view>
+<!-- Sets <user-view>.firstName = this.managerName; -->
+```
+
+**Some attributes are special.** When binding to `style`, `href`, `class`, `for` or
+`data-*` attributes, it is recommend that you use [attribute binding](#annotated-attribute-binding) 
+syntax. For more information, see [Binding to native element attributes](#binding-to-native-element-attributes).
+
+### Binding to text content 
+
+To bind to a child element's `textContent`, you can simply include the
+annotation inside the child element. The binding annotation must currently span
+the **entire content** of the tag:
+
+user_view.html:
+
+```html
+<dom-module id="user-view">
+    <template>   
+      First: <span>{{firstName}}</span><br>
       Last: <span>{{lastName}}</span>
     </template>
 </dom-module>
@@ -669,4 +735,3 @@ Attribute binding to dynamic values (use `$=`):
 <!-- dataset -->
 <div data-bar$="{{baz}}"></div>
 ```
-
