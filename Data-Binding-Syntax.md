@@ -136,7 +136,7 @@ class User extends JsProxy {
 
 See [Binding to structured data](#binding-to-structured-data) for details.
 
-### Property change notification and two-way binding {#property-notification}
+### Property change notification and two-way binding
 
 Polymer supports cooperative two-way binding between elements, allowing elements
 that "produce" data or propagate data changes upwards to
