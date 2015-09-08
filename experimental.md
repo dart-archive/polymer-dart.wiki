@@ -56,7 +56,7 @@ tree lifecycle.
 | [Template stamping into local DOM](local-dom#local-dom-template) | \<dom-module>\<template>...\</template>\</dom-module>
 | [DOM distribution](local-dom#dom-distribution) | \<content>
 | [DOM API](local-dom#dom-api)  | Polymer.dom
-| [Configuring default values](properties.html)  | @property String myProperty = 'hello';
+| [Configuring default values](properties)  | @property String myProperty = 'hello';
 | [Bottom-up callback after configuration](registration-and-lifecycle#ready-callback-and-local-dom-initialization) | ready: () { … }
 
 ### Polymer standard features
