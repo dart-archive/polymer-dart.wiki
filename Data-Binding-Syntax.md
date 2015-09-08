@@ -594,7 +594,7 @@ class XCustom extends PolymerElement {
 }
 ```
 
-## Binding to array items {#binding-to-array-items}
+## Binding to array items
 
 Explicit bindings to array items by index isn't supported:
     
