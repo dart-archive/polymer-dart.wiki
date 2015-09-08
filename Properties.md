@@ -35,7 +35,7 @@ class XCustom extends PolymerElement {
   void userChanged(String newUser, String oldUser) { ... }
 
   @eventHandler(String user, bool isHappy) =>
-    '$user is{isHappy ? ' not' : ''} happy';
+    '$user is{!isHappy ? ' not' : ''} happy';
 }
 ```
 
