@@ -4,7 +4,7 @@ shared code modules called _behaviors_.
 A behavior is similar to a typical mixin, but it can also define
 [lifecycle callbacks](registration-and-lifecycle#lifecycle-callbacks),  [declared
 properties](properties), [default attributes](registration-and-lifecycle#static-attributes-on-host),
-[`observers`](properties#observing-changes-to-multiple-properties), and [`listeners`](events#event-listener-setup).
+[observers](properties#observing-changes-to-multiple-properties), and [listeners](events#event-listener-setup).
 
 To add a behavior to a Polymer element definition, include it as
 a mixin on your element class.
