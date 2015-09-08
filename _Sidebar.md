@@ -12,5 +12,3 @@
 * [Utility Functions](https://github.com/dart-lang/polymer-dart/wiki/utility-functions)
 * [Global Settings](https://github.com/dart-lang/polymer-dart/wiki/global-settings)
 * [Experimental Features](https://github.com/dart-lang/polymer-dart/wiki/experimental)
-
-[Design Documents](design-documents)
