@@ -1,5 +1,7 @@
 ## Polymer 1.0 Developer Guide
 
+**Note**: Polymer 1.0 is not yet released. You can play around with it today by using a git dependency on the `behaviors` branch of this repo.
+
 * [Feature Overview](https://github.com/dart-lang/polymer-dart/wiki/feature-overview)
 * [Registration and Lifecycle](https://github.com/dart-lang/polymer-dart/wiki/registration-and-lifecycle)
 * [Properties](https://github.com/dart-lang/polymer-dart/wiki/properties)
