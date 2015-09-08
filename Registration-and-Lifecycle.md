@@ -1,7 +1,7 @@
 To register a custom element, use the `PolymerRegister` annotation on a class,
 and pass in the tag name for the new element. The class must extend either
 `PolymerElement` or a native html element class. See
-[type-extension](#type-extension) for more info on extending native elements.
+[type-extension](#extend-native-html-elements) for more info on extending native elements.
 
 By specification, the custom element's name **must contain a dash (-)**. 
 
@@ -34,7 +34,7 @@ work in some cases. If you want to share behavior between elements it is
 recommended that you encapsulate the shared logic in a [behavior](#behaviors),
 which is a special type of mixin class.
 
-### Define a custom constructor<a id="custom-constructor"></a>
+### Define a custom constructor
 
 If you want users of your element to be able to do `new MyElement()`, you can
 do that by simply making a factory constructor which calls
