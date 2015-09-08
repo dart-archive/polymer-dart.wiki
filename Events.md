@@ -79,7 +79,7 @@ converted to lowercase**. This is because HTML attribute names are case
 insensitive. So specifying `on-myEvent` adds a listener for `myevent`. The event handler 
 _name_ (for example, `handleClick`) **is** case sensitive.
 
-**Compatibility note:** The syntax differs from 0.5, which required curly brackets ({%raw%}{{}}{%endraw%})
+**Compatibility note:** The syntax differs from 0.5, which required curly brackets ({{}})
 around the event handler name.
 
 **Lowercase event names.** When you use a declarative handler, the event name 
@@ -319,14 +319,13 @@ converted to lowercase**. This is because HTML attribute names are case
 insensitive. So specifying `on-myEvent` adds a listener for `myevent`. The event handler 
 _name_ (for example, `handleClick`) **is** case sensitive.
 
-**Compatibility note:** The syntax differs from 0.5, which required curly brackets ({%raw%}{{}}{%endraw%})
+**Compatibility note:** The syntax differs from 0.5, which required curly brackets ({{}})
 around the event handler name.
 
 **Lowercase event names.** When you use a declarative handler, the event name 
 is converted to lowercase, because attributes are case-insensitive.
 So the attribute `on-core-signal-newData` sets up a listener for `core-signal-newdata`, 
 _not_ `core-signal-newData`. To avoid confusion, always use lowercase event names.
-{: .alert .alert-info } 
 
 
 ## Gesture events {#gestures}
