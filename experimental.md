@@ -80,4 +80,4 @@ The Polymer standard layer adds declarative data binding, events, property notif
 | [Read-only properties](properties#read-only-properties) |  @property String get myString;
 | [Utility functions](utility-functions) | toggleClass, toggleAttribute, fire, async, …
 | [Scoped styling](styling) | \<style> in \<dom-module>, Shadow-DOM styling rules (:host, ...)
-| [General polymer settings](settings) | \<script> Polymer = { ... }; \</script>
+| [General polymer settings](global-settings) | \<script> Polymer = { ... }; \</script>
