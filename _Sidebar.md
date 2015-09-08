@@ -1,4 +1,4 @@
-Developer Guide (>0.16.0)
+[1.0 Developer Guide](https://github.com/dart-lang/polymer-dart/wiki/)
 * [Feature Overview](https://github.com/dart-lang/polymer-dart/wiki/feature-overview)
 * [Registration and Lifecycle](https://github.com/dart-lang/polymer-dart/wiki/registration-and-lifecycle)
 * [Properties](https://github.com/dart-lang/polymer-dart/wiki/properties)
