@@ -1,24 +1,24 @@
 We call the DOM that an element is in charge of creating and managing its _local
-DOM_. This is distinct from the element's children which are sometimes called
+DOM_. This is distinct from the element's children, which are sometimes called
 its _light DOM_ for clarity.
 
 Polymer supports multiple local DOM implementations. On browsers
 that support shadow DOM, shadow DOM may be used to create local DOM. On other
 supported browsers, Polymer provides local DOM via a custom
-implementation called _shady DOM_ which is inspired by and compatible with shadow
+implementation called _shady DOM_, which is inspired by and compatible with shadow
 DOM.
 
 **Note:** 
 Currently Polymer uses shady DOM by default on all browsers.
-To opt-in to using shadow DOM where available, see [Global settings](global-settings)
+To opt into using shadow DOM where available, see [Global Settings](global-settings).
 
 ## Local DOM template
 
 To specify DOM to use for an element's local DOM, use the `<dom-module>` element.
 Give the `<dom-module>` an `id` attribute that matches the first argument to the
 `@PolymerRegister(...)` annotation on the elements class, and put a `<template>`
- inside the `<dom-module>`. Polymer will automatically clone this template's
- contents into the element's local DOM.
+inside the `<dom-module>`. Polymer will automatically clone this template's
+contents into the element's local DOM.
 
 Example:
 
@@ -46,16 +46,16 @@ class XFoo extends PolymerElement { ... }
 ```
 
 We say that an element definition has an imperative and declarative portion. The imperative
-portion is dart code, and the declarative portion is the html code which
-contains the `<dom-module>` element. Typically, the html portion will be
-referenced by the dart portion, using an @HtmlImport annotation on the library
+portion is Dart code, and the declarative portion is the HTML code that
+contains the `<dom-module>` element. Typically, the HTML portion is
+referenced by the Dart portion, using an @HtmlImport annotation on the library
 as shown above.
 
-**Note** This is one way that Polymer Dart and Polymer Js differ. In Polymer JS
-everything would typically be driven by html imports in your html files. In
-Polymer Dart it is instead recommended that your dart files import your html
-files using @HtmlImport. It is also recommended that your html files only
-contain html, not script tags. By doing it this way, the entire program is
+**Note** This is one way that Polymer Dart and Polymer JS differ. In Polymer JS
+everything would typically be driven by HTML imports in your HTML files. In
+Polymer Dart it is instead recommended that your Dart files import your HTML
+files using @HtmlImport. It is also recommended that your HTML files only
+contain HTML, not script tags. This way, the entire program is
 reachable from your entry point script (the one with a `main`).
 
 **Note:** Defining an element in the main HTML document is not currently supported.
@@ -152,7 +152,7 @@ Adding and removing children:
 
 Calling `append`/`insertBefore` where `parent` is a custom Polymer element adds the node to the light DOM of the element.  In order to insert/append into the local dom of a custom element, use `root` as the parent.
 
- **Async operations:** The insert, append, and remove operations are transacted lazily in certain cases for performance.  In order to interrogate the dom (e.g. `offsetHeight`, `getComputedStyle`, etc.) immediately after one of these operations, call `PolymerDom.flush()` first.
+ **Async operations:** The insert, append, and remove operations are transacted lazily in certain cases for performance.  In order to interrogate the DOM (e.g. `offsetHeight`, `getComputedStyle`, etc.) immediately after one of these operations, call `PolymerDom.flush()` first.
 
 Parent and child APIs:
  
@@ -230,7 +230,7 @@ var insert = document.createElement('div');
 Polymer.dom($['container']).insertBefore(insert, $['first']);
 ```
 
-Sometimes it's necessary to access the elements which have been distributed to a given `<content>` insertion point or to know to which `<content>` a given node has been distributed. The `getDistributedNodes` and `getDestinationInsertionPoints` methods, respectively, provide this information:
+Sometimes it's necessary to access the elements that have been distributed to a given `<content>` insertion point or to know to which `<content>` a given node has been distributed. The `getDistributedNodes` and `getDestinationInsertionPoints` methods, respectively, provide this information:
 
 
 ```html
