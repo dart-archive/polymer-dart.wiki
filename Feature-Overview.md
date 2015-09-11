@@ -69,5 +69,5 @@ This guide divides the features into the following groups:
 *   [Experimental features and elements](experimental). Experimental template and styling features.
     Feature layering.
 
-If you're migrating an existing 0.5 element to the new APIs, see the [Migration guide](migration)
+If you're migrating an existing 0.5 element to the new APIs, see the [Migration guide](Migration-Guide)
 for advice.
