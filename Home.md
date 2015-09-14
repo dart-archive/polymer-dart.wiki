@@ -14,6 +14,8 @@ With Polymer Dart, you can:
 
 ## Where to start
 
+**Note:** These tutorials are not yet up to date, and reflect the 0.16.0 version of Polymer Dart.
+
 You can get a quick start with any of the following:
 
 [Polymer Dart Code Lab](https://www.dartlang.org/codelabs/polymer/)
