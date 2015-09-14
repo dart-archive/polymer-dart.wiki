@@ -18,11 +18,6 @@ With Polymer Dart, you can:
 
 You can get a quick start with any of the following:
 
-[Polymer Dart Code Lab](https://www.dartlang.org/codelabs/polymer/)
-: Follow this if you like to learn by coding.
-This code lab walks you through building a single-page admin console and
-the custom elements that it requires.
-
 [Tutorial: Define a Custom Element](https://www.dartlang.org/docs/tutorials/polymer-intro/)
 : Read this if you like a more structured walkthrough.
 This tutorial provides a detailed introduction to using Polymer Dart
