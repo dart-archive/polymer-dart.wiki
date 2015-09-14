@@ -14,21 +14,11 @@ With Polymer Dart, you can:
 
 ## Where to start
 
-**Note:** These tutorials are not yet up to date, and reflect the 0.16.0 version of Polymer Dart.
-
-You can get a quick start with any of the following:
-
-[Tutorial: Define a Custom Element](https://www.dartlang.org/docs/tutorials/polymer-intro/)
-: Read this if you like a more structured walkthrough.
-This tutorial provides a detailed introduction to using Polymer Dart
+[Define a Custom Element](https://www.dartlang.org/docs/tutorials/polymer-intro/)
+is a tutorial that provides a detailed introduction to using Polymer Dart
 to create custom elements.
 
-[Frequently Asked Questions (FAQ)](https://www.dartlang.org/polymer/faq.html)
-: Get the answers to common questions about Polymer Dart.
-This page has up-to-the-minute information that
-hasn't yet made its way into the documentation.
-
-Still here? Keep reading!
+**Note:** The tutorial is not yet up to date, and reflects the 0.16.0 version of Polymer Dart.
 
 
 <hr>
@@ -101,7 +91,7 @@ from the polymer_elements package:
 </body>
 ```
 
-For more information, see [Using Elements](https://www.dartlang.org/using-elements/).
+For more information, see [Using Elements](https://www.dartlang.org/polymer/using-elements/).
 
 
 <hr>
@@ -154,15 +144,8 @@ as well as the source code that _implements_ polymer.dart.
 
 ### Samples
 
-Here are a few places to find polymer.dart sample code:
-
-[polymer-dart-patterns](https://github.com/dart-lang/polymer-dart-patterns)
-: Small, useful samples that show how to do things the polymer.dart way.
-
-[polymer-and-dart-codelab](https://github.com/dart-lang/polymer-and-dart-codelab)
-: A larger sample, implementing the app featured in
-[Polymer Dart Code Lab](https://www.dartlang.org/codelabs/polymer/).
-
+[polymer-dart-patterns](https://github.com/dart-lang/polymer-dart-patterns):
+Small, useful samples that show how to do things the polymer.dart way.
 
 ### Polymer Dart
 
@@ -189,7 +172,7 @@ We actively encourage your feedback and questions.
   (Note: That list isn't Dart specific.)
 * Please file [bugs and feature requests][new-issue] for polymer.dart.
 
-Keep an eye on this page and the [FAQ](https://www.dartlang.org/polymer/faq.html)
+Keep an eye on this page
 for the latest information about polymer.dart.
 
 ## Developer Guide
