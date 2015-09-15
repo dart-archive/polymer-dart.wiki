@@ -1,5 +1,3 @@
-# Declarative initializers
-
 This document presents a design for a package that allows users to express
 initializers in Dart. This design is motivated by use cases in supporting
 custom element APIs. The proposal in this document doesn't require any changes
