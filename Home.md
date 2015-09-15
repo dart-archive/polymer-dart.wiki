@@ -1,4 +1,4 @@
-**Note**: This is a guide for Polymer 1.0, which is not yet released. You can play around with it today by using a git dependency on the `behaviors` branch of this repo. For information on Polymer <=0.16.x, visit [dartlang.org](https://www.dartlang.org/polymer/).
+**Note**: This is a guide for Polymer 1.0, which is not yet released. You can play around with it today by using a git dependency on the `behaviors` branch of this repo. For information on Polymer <=0.16.x, visit www.dartlang.org/polymer-old.
 
 Use Polymer Dart—a Dart port of [Polymer](http://www.polymer-project.org)—to
 build structured, encapsulated, client-side web apps with Dart and
