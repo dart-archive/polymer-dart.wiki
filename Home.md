@@ -175,7 +175,7 @@ We actively encourage your feedback and questions.
 Keep an eye on this page
 for the latest information about polymer.dart.
 
-## Developer Guide
+## Developer guide
 
 * [Feature Overview](https://github.com/dart-lang/polymer-dart/wiki/feature-overview)
 * [Registration and Lifecycle](https://github.com/dart-lang/polymer-dart/wiki/registration-and-lifecycle)
