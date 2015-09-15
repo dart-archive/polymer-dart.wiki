@@ -1,5 +1,3 @@
-# Transparently consume material elements in Dart
-
 This document organizes a collection of design documents with the purpose of
 making it as easy as possible to consume custom elements, especially the
 material custom elements, in Dart programs. Please note that the examples in
