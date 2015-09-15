@@ -1,9 +1,9 @@
 To register a custom element, use the `PolymerRegister` annotation on a class,
 and pass in the tag name for the new element. The class must extend either
-`PolymerElement` or a native html element class. See
-[type-extension](#extend-native-html-elements) for more info on extending native elements.
+`PolymerElement` or a native HTML element class. See the section
+[Extend native HTML elements](#extend-native-html-elements) for more information.
 
-By specification, the custom element's name **must contain a dash (-)**. 
+By specification, the custom element's name **must contain a dash (`-`)**. 
 
 You must also call `initPolymer` at some point in your program, which will
 find all the annotations and do the actual registration.
@@ -31,7 +31,7 @@ main() async {
 
 Extending other custom elements is not directly supported today, although it may
 work in some cases. If you want to share behavior between elements it is
-recommended that you encapsulate the shared logic in a [behavior](#behaviors),
+recommended that you encapsulate the shared logic in a [behavior](/dart-lang/polymer-dart/wiki/behaviors),
 which is a special type of mixin class.
 
 ### Define a custom constructor
@@ -158,9 +158,10 @@ void ready() {
 }
 ```
 
+<hr>
 **Note:** This example uses [Automatic node finding](local-dom#node-finding) to
 access a local DOM element. 
-{: .alert .alert-info }
+<hr>
 
 Within a given tree, `ready` is generally called in _document order_, but you should not
 rely on the ordering of initialization callbacks between sibling elements, or between 
@@ -203,11 +204,13 @@ void attached() {
 }
 ```
 
-**Dart note:**: In Polymer JS, the `ready` method will actually be called before
+<hr>
+**Dart note:** In Polymer JS, the `ready` method will actually be called before
 the `created` constructor, but in dart it is the other way around. This is
 because it gets invokes as part of the `polymerCreated()` call inside of the
 `PolymerElement.created()` constructor, which runs before your custom element
 constructor.
+<hr>
 
 ## Static attributes on host
 
@@ -243,12 +246,13 @@ Results in:
 </x-custom>
 ```
 
+<hr>
 **Note:** The `class` attribute can't be configured using `hostAttributes`.
-{: .alert .alert-error }
+<hr>
 
 ## Behaviors
 
 Elements can share code in the form of _behaviors_, which can define 
 properties, lifecycle callbacks, event listeners, and other features.
 
-For more information, see [Behaviors](behaviors).
+For more information, see [Behaviors](/dart-lang/polymer-dart/wiki/behaviors).
