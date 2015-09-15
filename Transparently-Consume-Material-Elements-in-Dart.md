@@ -137,6 +137,6 @@ few places where we can improve this:
 * Move some other pieces from polymer.dart out to the `web_components` package.
   For example, html inlining, and the polyfill injection transformer.
 
-[1]: https://github.com/dart-lang/polymer-dart/wiki/Declarative-initializers
-[2]: https://github.com/dart-lang/polymer-dart/wiki/Initialization-from-HTML
-[3]: https://github.com/dart-lang/polymer-dart/wiki/Dart-to-HTML-imports
+[1]: Declarative-initializers
+[2]: Initialization-from-HTML
+[3]: Dart-to-HTML-imports

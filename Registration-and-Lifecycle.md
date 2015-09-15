@@ -31,7 +31,7 @@ main() async {
 
 Extending other custom elements is not directly supported today, although it may
 work in some cases. If you want to share behavior between elements it is
-recommended that you encapsulate the shared logic in a [behavior](/dart-lang/polymer-dart/wiki/behaviors),
+recommended that you encapsulate the shared logic in a [behavior](behaviors),
 which is a special type of mixin class.
 
 ### Define a custom constructor
@@ -255,4 +255,4 @@ Results in:
 Elements can share code in the form of _behaviors_, which can define 
 properties, lifecycle callbacks, event listeners, and other features.
 
-For more information, see [Behaviors](/dart-lang/polymer-dart/wiki/behaviors).
+For more information, see [Behaviors](behaviors).

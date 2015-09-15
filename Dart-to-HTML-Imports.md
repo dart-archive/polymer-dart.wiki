@@ -121,4 +121,4 @@ The transformation algorithm is as follows:
 
 
 
-[1]: https://github.com/dart-lang/polymer-dart/wiki/Declarative-initializers
+[1]: Declarative-initializers

@@ -183,10 +183,10 @@ for the latest information about Polymer Dart.
   * [Initialization from HTML][2]		
   * [Dart-to-HTML imports][3]		
 	
-[0]: https://github.com/dart-lang/polymer-dart/wiki/Transparently-consume-material-elements-in-Dart		
-[1]: https://github.com/dart-lang/polymer-dart/wiki/Declarative-initializers		
-[2]: https://github.com/dart-lang/polymer-dart/wiki/Initialization-from-HTML		
-[3]: https://github.com/dart-lang/polymer-dart/wiki/Dart-to-HTML-imports
+[0]: Transparently-consume-material-elements-in-Dart		
+[1]: Declarative-initializers		
+[2]: Initialization-from-HTML		
+[3]: Dart-to-HTML-imports
 [so]: http://stackoverflow.com/tags/dart
 [web-list]: https://groups.google.com/a/dartlang.org/forum/#!forum/web
 [polymer-dev-list]: https://groups.google.com/forum/?fromgroups=#!forum/polymer-dev

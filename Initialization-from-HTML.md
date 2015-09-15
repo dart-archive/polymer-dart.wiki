@@ -139,8 +139,7 @@ transformers:
 ```
 
 
-[1]: https://github.com/dart-lang/polymer-dart/wiki/Transparently-consume-material-elements-in-Dart
-[2]: https://github.com/dart-lang/polymer-dart/wiki/Declarative-initializers
-[3]: https://github.com/dart-lang/polymer-dart/wiki/Dart-to-HTML-imports
-[4]: https://github.com/dart-lang/smoke/blob/f3ddaee2216d07e8ff1994b90cf350d0cfed3052/lib/smoke.dart#L9
+[1]: Transparently-consume-material-elements-in-Dart
+[2]: Declarative-initializers
+[3]: Dart-to-HTML-imports
 [4]: https://github.com/dart-lang/polymer-dart/blob/c05fb1be3a2ce985c01d4b125092efef031ffffc/lib/src/mirror_loader.dart#L68
