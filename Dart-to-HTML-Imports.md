@@ -1,5 +1,3 @@
-# Dart-to-HTML imports
-
 This document presents a design for an annotation that allows users to write
 HTML imports from Dart code. This proposal relies on an existing proposal to add
 an [initialization package][1].
