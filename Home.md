@@ -178,10 +178,10 @@ Keep an eye on this page
 for the latest information about Polymer Dart.
 
 ## Past design docs	
-* [Transparently consume material elements in Dart][0]		
-  * [Declarative initialization][1]		
+* [Transparently Consume Material Elements in Dart][0]		
+  * [Declarative Initializers][1]		
   * [Initialization from HTML][2]		
-  * [Dart-to-HTML imports][3]		
+  * [Dart-to-HTML Imports][3]		
 	
 [0]: Transparently-consume-material-elements-in-Dart		
 [1]: Declarative-initializers		
