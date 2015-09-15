@@ -1,5 +1,3 @@
-# Dart initialization from HTML
-
 This document presents how to support static initialization of code loaded from
 HTML documents in Dart script tags and HTML imports. This document is part of a
 [larger design][1] to restructure how we consume custom elements in Dart.
