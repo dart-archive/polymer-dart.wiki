@@ -386,8 +386,8 @@ value of the path changes.
 ### Path change notification
 
 Two-way data-binding and observation of paths in Polymer is achieved using a
-similar strategy to the one described above for [2-way property binding
-](#property-notification): 
+similar strategy to the one described above for
+[2-way property binding](#property-change-notification-and-two-way-binding): 
 
 1.  When a sub-property of a property changes, an element fires a non-bubbling
     `<property>-changed` DOM event with a `detail[path]` value indicating the
@@ -546,7 +546,8 @@ A computed binding's dependent properties are interpreted relative to the curren
 _binding scope_. For example, inside a [template repeater](data-binding-helper-elements#dom-repeat),
 a dependent property could refer to the current `item`.
 
-For an example computed binding using a path with a wildcard, see [Binding to array items](#binding-to-array-items).
+For an example of computed binding using a path with a wildcard,
+see [Binding to array items](#binding-to-array-items).
 
 ### Literal arguments to computed bindings
 
