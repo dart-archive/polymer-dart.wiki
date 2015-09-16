@@ -19,7 +19,7 @@ Example:
 class XCustom extends PolymerElement {
   XCustom.created() : super.created():
   
-  @Property(observer: `userChanged`)
+  @Property(observer: 'userChanged')
   String user;
   
   @Property(reflectToAttribute: true)
@@ -49,11 +49,11 @@ The `Property` object supports the following named arguments for each property:
 <td>reflectToAttribute</td>
 <td>Type: <code>bool</code><br> 
 
-Set to `true` to cause the corresponding attribute to be set on the host node
-when the property value changes. If the property type is `bool`, the attribute
+Set to <code>true</code> to cause the corresponding attribute to be set on the host node
+when the property value changes. If the property type is <code>bool</code>, the attribute
 is created as a standard HTML boolean attribute (set if true, not set if false).
 For other property types, the attribute value is a string representation of the
-property value. Equivalent to `reflect` in Polymer 0.5.
+property value. Equivalent to <code>reflect</code> in Polymer 0.5.
 See <a href="#reflecting-properties-to-attributes">Reflecting properties to attributes</a> for
 more information.
 </td>
@@ -62,8 +62,8 @@ more information.
 <td>notify</td>
 <td>Type: <code>bool</code><br> 
 
-If `true`, the property is available for two-way data binding. In addition, an
-event, `propertyName-changed` is fired whenever the
+If <code>true</code>, the property is available for two-way data binding. In addition, an
+event, <code>propertyName-changed</code> is fired whenever the
 property changes. See <a href="#property-change-notification-events">Property change notification events</a>
 for more information.
 </td>
@@ -84,8 +84,8 @@ properties should never be written to directly. See
 
 The value is interpreted as a method name to be invoked when the property value 
 changes. Note that unlike in 0.5, <strong>property change handlers must be registered 
-explicitly.</strong> The `propertyName-changed` method will not be 
-invoked automatically. See <a href="#property-change-observers">Property change callbacks</a>
+explicitly.</strong> The <code>propertyName-changed</code> method will not be 
+invoked automatically. See <a href="#property-change-observers">Property change observers</a>
 for more information.
 </td>
 </tr>
