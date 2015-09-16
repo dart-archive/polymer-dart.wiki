@@ -31,7 +31,7 @@ Shadow DOM rules).
 
 Loading external stylesheets (as opposed to defining them inline in HTML) for
 styling local DOM is currently supported via an [experimental
-feature](styling.html#external-stylesheets).
+feature](#external-stylesheets).
 
 ### Styling distributed children (::content)
 
@@ -319,7 +319,7 @@ Example:
     <button on-tap="changeTheme">Change theme</button>
   </template>
 </dom-module>
-```html
+```
     
 `x_custom.dart`:
 
@@ -353,7 +353,7 @@ dynamism will continue to be explored.
 *   Only rules which match the element at *creation time* are applied. Any dynamic
     changes that update variable values are not applied automatically.
 
-    HTML:
+HTML:
     
 ```html
 <div class="container">
@@ -361,7 +361,7 @@ dynamism will continue to be explored.
 </div>
 ```
 
-    CSS:
+CSS:
       
 ```html
 /* applies */
@@ -400,11 +400,11 @@ x-foo.b {
 }
 ```
 
-    However, the shim does not currently support dynamism at the point of
-    *definition* of a custom property.  In the following example,
-    `updateStyles()` would be required to update the value of `--title-
-    background` being applied to `#title` when the `highlighted` class was added
-    or removed.
+However, the shim does not currently support dynamism at the point of
+*definition* of a custom property.  In the following example,
+`updateStyles()` would be required to update the value of
+`--title-background` being applied to `#title` when the `highlighted` class was added
+or removed.
 
 ```html
 #title {
@@ -551,7 +551,7 @@ To include an external stylesheet at the document level that includes
 local DOM aware rules, use a _standard_ HTML import to import a document
 that includes a `custom-style` element.
 
-index.html:
+`index.html`:
 
 ```html
 <html>
