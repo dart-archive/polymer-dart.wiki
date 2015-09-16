@@ -109,11 +109,13 @@ When mapping attribute names to property names:
 The same mappings happen in reverse when converting property names to attribute
 names (for example, if a property is defined using `reflectToAttribute: true`.)
 
+<hr>
 **Compatibility note:** In 0.5, Polymer attempted to map attribute names to corresponding properties.
 For example, the attribute `foobar` would map to the property `fooBar` if it was
 defined on the element. This **does not happen in 0.8** &mdash; attribute to property
 mappings are set up on the element at registration time based on the rules
 described above.
+<hr>
 
 ## Attribute deserialization
 
@@ -182,11 +184,12 @@ index.dart:
 <!-- Sets <x-custom>.userName = 'Scott';  -->
 ```
 
-
+<hr>
 **Note:** Deserialization occurs both at create time, and at runtime (for
 example, when the attribute is changed using `setAttribute`).  However, it is
 encouraged that attributes only be used for configuring properties in static
 markup, and instead that properties are set directly for changes at runtime. 
+<hr>
 
 
 ## Property change observers
@@ -225,7 +228,7 @@ class XCustom extends PolymerElement {
 }
 ```
 
-    
+<hr>
 **Dart note:** You must also annotate each of the methods with @eventHandler in
 order to make them available via reflection.
 
@@ -236,6 +239,8 @@ order to make them available via reflection.
 by using the `set` function to modify any properties on your class. This is
 different from Polymer JS because we cannot dynamically create fields on your
 class. We will investigate alternatives for Polymer Dart 1.1.0.
+<hr>
+
 
 ### Observing changes to multiple properties
 
@@ -301,12 +306,14 @@ class XCustom extends PolymerElement {
 To observe a change to a path (object sub-property) the value **must be changed in
 one of the following ways**:
 
-*   Using a Polymer [property binding](data-binding.html#property-binding) to another element.
-*   Using the [`set`](data-binding.html#set-path) API, which provides the
+*   Using a Polymer [property binding](data-binding-syntax#binding-annotations) to another element.
+*   Using the [`set`](properties) API, which provides the
     required notification to elements with registered interest.
     
-**Dart note:** The above rules also apply to top level properties in dart, as
-noted in the Property Observers section.
+<hr>
+**Dart note:** The above rules also apply to top-level properties in Dart.
+<hr>
+
 
 ### Deep path observation
 
@@ -495,7 +502,7 @@ value changes. These events are used by the two-way data binding system, and can
 also notify external scripts and frameworks to respond to changes in the element.
 
 For more on property change notifications and data binding, see  [Property
-change notification and two-way binding](data-binding.html#property-notification).
+change notification and two-way binding](data-binding-syntax#property-change-notification-and-two-way-binding).
 
 
 ## Read-only properties
@@ -524,12 +531,14 @@ class MyElement extends PolymerElement {
 }
 ```
     
-**Dart Note:** In Polymer Js they create magic `_set{{PropertyName}}` functions,
+<hr>
+**Dart note:** In Polymer Js they create magic `_set{{PropertyName}}` functions,
 which set the value and call notifyPath. In dart we can't create these on the
 fly, so you have to manually call `notifyPath`.
+</hr>
 
 For more on read-only properties and data binding, see 
-[Property change notification and two-way binding](data-binding.html#property-notification).
+[Property change notification and two-way binding](data-binding-syntax#property-change-notification-and-two-way-binding).
 
 ## Computed properties
 
@@ -553,10 +562,12 @@ are defined (`!= null`). So each dependent properties should have a
 default value (or otherwise be initialized to a non-`null` value) to ensure the
 property is computed.
 
+<hr>
 **Note:** The definition of a computing function looks like the 
 definition of a [multi-property observer](#observing-changes-to-multiple-properties),
 and the two act almost identically. The only difference is that the 
 computed property function returns a value that's exposed as a virtual property.
+</hr>
 
 x_custom.html:
 
@@ -598,9 +609,11 @@ well as any of the arguments types supported by `observers`, including [paths](#
 [paths with wildcards](#deep-path-observation), and [paths to array splices](#list-observation).  
 The arguments received by the computing function match those described in the sections referenced above.
 
+<hr>
 **Note:** If you only need a computed property for a data binding, you
 can use a computed binding instead. See 
-[Computed bindings](data-binding.html#annotated-computed).
+[Computed bindings](data-binding-syntax#computed-bindings).
+<hr>
 
 ## Reflecting properties to attributes
 
@@ -627,7 +640,7 @@ class XCustom extends PolymerElement {
 ### Attribute serialization
 
 When reflecting a property to an attribute or 
-[binding a property to an attribute](data-binding.html#attribute-binding),
+[binding a property to an attribute](data-binding-syntax#annotated-attribute-binding),
 the property value is _serialized_ to the attribute.
 
 By default, values are serialized according to value's  _current_ type.
