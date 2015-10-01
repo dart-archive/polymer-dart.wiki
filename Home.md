@@ -80,6 +80,7 @@ that uses a `<paper-input>` element
 from the polymer_elements package:
 
 <!-- from polymer/get_element/web/index.html -->
+index.html:
 ```html
 <head>
   ...
@@ -89,8 +90,12 @@ from the polymer_elements package:
 <body unresolved>
   <paper-input label="Type something..."></paper-input>
   ...
-  <script type="application/dart">export 'package:polymer/init.dart';</script>
+  <script type="application/dart" src="index.dart"></script>
 </body>
+```
+index.dart:
+```dart
+export 'package:polymer/init.dart';
 ```
 
 For more information, see [Using Elements](https://www.dartlang.org/polymer/using-elements/).
