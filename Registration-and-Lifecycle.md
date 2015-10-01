@@ -66,8 +66,7 @@ be supported in a future release). These native element extensions are called
 _type extension custom elements_.
 
 To extend a native HTML element, extend the native class instead of
-`PolymerElement`, and then mix in all of `PolymerMixin`, `PolymerBase`, and
-`JsProxy`. Then, call `polymerCreated()` inside the `created` constructor.
+`PolymerElement`, and mix in `PolymerBase` and `PolymerMixin`. Then, call `polymerCreated()` inside the `created` constructor.
 You must also supply the tag name in the `extendsTag` named parameter
 of the `PolymerRegister` annotation, but this restriction may go away in the
 future.
@@ -76,8 +75,7 @@ Example:
 
 ```dart
 @PolymerRegister('my-input', extendsTag: 'input')
-class MyInput extends InputElement with
-    PolymerMixin, PolymerBase, JsProxy {
+class MyInput extends InputElement with PolymerBase, PolymerMixin {
   MyInput.created() : super.created() {
     polymerCreated();
   }
