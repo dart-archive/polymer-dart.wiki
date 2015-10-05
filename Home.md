@@ -14,15 +14,6 @@ With Polymer Dart (also known as _polymer.dart_), you can:
 * Use emerging web standards—Custom Elements, HTML Imports, Shadow DOM,
   and more—today.
 
-## Where to start
-
-[Define a Custom Element](https://www.dartlang.org/docs/tutorials/polymer-intro/)
-is a tutorial that provides a detailed introduction to using Polymer Dart
-to create custom elements.
-
-**Note:** The tutorial is not yet up to date, and reflects the 0.16.0 version of Polymer Dart.
-
-
 <hr>
 ## Structuring your app
 
