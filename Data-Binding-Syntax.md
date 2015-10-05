@@ -128,8 +128,12 @@ class MainView extends PolymerElement {
 }
 
 class User extends JsProxy {
+  @reflectable
   String first;
+
+  @reflectable
   String last;
+
   User(this.first, this.last);
 }
 ```
@@ -517,7 +521,7 @@ class XCustom extends PolymerElement {
   @property
   String last;
   
-  @eventHandler
+  @reflectable
   String computeFullName(String first, String last) => '$first $last';
 }
 ```
@@ -590,7 +594,7 @@ import 'dart:math';
 class XCustom extends PolymerElement {
   XCustom.created() : super.created();
 
-  @eventHandler
+  @reflectable
   double doThisOnce() => new Random().nextDouble();
 }
 ```
@@ -636,7 +640,7 @@ class BindArrayElement extends PolymerElement {
 
   // first argument is the change record for the array change,
   // change['base'] is the array specified in the binding
-  @eventHandler
+  @reflectable
   String arrayItem(Map change, int index, String path) {
     // get(path, root) returns a value for a path relative to a root object.
     return get(path, change['base'][index]);
