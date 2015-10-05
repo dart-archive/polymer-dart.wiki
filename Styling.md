@@ -324,16 +324,16 @@ Example:
 `x_custom.dart`:
 
 ```dart
-    @PolymerRegister('x-custom')
-    class XCustom extends PolymerElement {
-      XCustom.created() : super.created();
+@PolymerRegister('x-custom')
+class XCustom extends PolymerElement {
+  XCustom.created() : super.created();
       
-      @eventHandler
-      void changeTheme([_, __]) {
-        customStyle['--my-toolbar-color'] = 'blue';
-        updateStyles();
-      }
-    }
+  @reflectable
+  void changeTheme([_, __]) {
+    customStyle['--my-toolbar-color'] = 'blue';
+    updateStyles();
+  }
+}
 ```
 
 ### Custom Properties Shim - Limitations and API details
