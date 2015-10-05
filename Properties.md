@@ -31,10 +31,11 @@ class XCustom extends PolymerElement {
   @Property(computed: 'computeUserMessage(user, isHappy)')
   String userMessage;
   
-  @eventHandler
+  @reflectable
   void userChanged(String newUser, String oldUser) { ... }
 
-  @eventHandler(String user, bool isHappy) =>
+  @reflectable
+  String computeUserMessage(String user, bool isHappy) =>
     '$user is{!isHappy ? ' not' : ''} happy';
 }
 ```
@@ -212,13 +213,13 @@ class XCustom extends PolymerElement {
   @Property(observer: 'highlightChanged')
   bool highlight;
 
-  @eventHandler
+  @reflectable
   void disabledChanged(newValue, oldValue) {
     toggleClass('disabled', newValue);
     set('highlight', true);
   }
 
-  @eventHandler
+  @reflectable
   void highlightChanged([_, __]) {
     classes.add('highlight');
     async(() {
@@ -229,7 +230,7 @@ class XCustom extends PolymerElement {
 ```
 
 <hr>
-**Dart note:** You must also annotate each of the methods with @eventHandler in
+**Dart note:** You must also annotate each of the methods with @reflectable in
 order to make them available via reflection.
 
 **Compatibility note:** The argument order for change handlers is currently the
@@ -523,7 +524,7 @@ class MyElement extends PolymerElement {
   String get myValue => _myValue;
   String _myValue;
   
-  @eventHandler
+  @reflectable
   someEventHandler() {
     _myValue = 'hello!';
     notifyPath('myValue', _myValue);
@@ -597,7 +598,7 @@ class XCustom extends PolymerElement {
   @Property(computed: 'computeFullName(first, last)')
   String fullName;
   
-  @eventHandler
+  @reflectable
   String computeFullName(String first, String last) {
     return '$first $last';
   }
