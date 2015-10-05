@@ -55,8 +55,12 @@ class EmployeeList extends PolymerElement {
 }
 
 class Employee extends JsProxy {
+  @reflectable
   String first;
+ 
+  @reflectable
   String last;
+
   Employee(this.first, this.last);
 }
 ```
@@ -119,7 +123,7 @@ class SimpleMenu extends PolymerElement {
     ]);
   }
 
-  @eventHandler
+  @reflectable
   void order(e, [_]) {
     var model = new DomRepeatModel.fromEvent(e);
     model.set('item.ordered', model.item.ordered + 1);
@@ -127,8 +131,12 @@ class SimpleMenu extends PolymerElement {
 }
 
 class MenuItem extends JsProxy {
+  @reflectable
   String name;
+
+  @reflectable
   int ordered = 0;
+
   MenuItem(this.name);
 }
 ```
@@ -168,7 +176,7 @@ of `items` change, set the `observe` property to a space-separated list of
 For example, for a `dom-repeat` with a filter of the following:
 
 ```dart
-@eventHandler
+@reflectable
 isEngineer(item) => item.type == 'engineer' || item.manager.type == 'engineer';
 ```
 
@@ -269,7 +277,7 @@ class EmployeeList extends PolymerElement {
     ]);
   }
 
-  @eventHandler
+  @reflectable
   void toggleSelection(e, target) {
     // Have to use js interop to use this today, see
     // https://github.com/dart-lang/polymer_interop/issues/7
@@ -279,7 +287,10 @@ class EmployeeList extends PolymerElement {
 }
 
 class Employee extends JsProxy {
+  @reflectable
   String first;
+  
+  @reflectable
   String last;
   
   Employee(this.first, this.last);
