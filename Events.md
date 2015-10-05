@@ -46,7 +46,7 @@ To add event listeners to local-DOM children, use
 <code>on-<var>event</var></code>  annotations in your template. This often
 eliminates the need to give an element an `id` solely for  the purpose of
 binding an event listener. For now you must also annotate the method with
-`@eventHandler` for technical reasons.
+`@reflectable` to make those methods available.
 
 Example:
 
@@ -67,7 +67,7 @@ x_custom.dart:
 class XCustom extends PolymerElement {
   XCustom.created() : super.created();
   
-  @eventHandler
+  @reflectable
   handleClick(event, [_]) {
     window.alert('Ow!');
   }
@@ -162,7 +162,7 @@ class DragMe extends PolymerElement {
   @property
   String message;
 
-  @eventHandler
+  @reflectable
   void handleTrack(e, detail) {
     switch(detail['state']) {
       case 'start':
