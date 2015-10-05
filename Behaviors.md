@@ -44,7 +44,7 @@ abstract class HighlightBehavior {
     set('isHighlighted', !isHighlighted);
   },
   
-  @eventHandler
+  @reflectable
   highlightChanged(bool newValue, _) {
     toggleClass('highlighted', newValue);
   }
