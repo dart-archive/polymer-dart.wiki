@@ -38,7 +38,7 @@ The index.dart file is not strictly needed, but is good practice. This kicks off
    `@Property(observer:` (15) on the variable, implementing an event handler (72), and calling 
    `notifyPath` on the variable when value changes (67, 85).
 5. The start (44), stop (54), reset (63), and updateTime (72) functions are now marked with the
-   `@eventHandler` annotation. See [Properties](Properties).
+   `@reflectable` annotation. See [Properties](Properties).
 6. Whenever the value of the counter object, call `notifyPath` with the new value (67, 85). See [Data Binding Syntax](Data-Binding-Syntax).
 
 ## tute_stopwatch.html
