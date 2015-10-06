@@ -50,7 +50,7 @@ use the `web_components` and `reflectable` transformers:
 dependencies:
   polymer: ^1.0.0
   web_components: ^0.12.0
-  reflectable: ^0.1.0
+  reflectable: ^0.3.0
 transformers:
 - web_components:
     entry_points:
