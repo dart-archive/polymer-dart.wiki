@@ -1,8 +1,7 @@
 Your best bet is to look at examples that have already been converted:
 
 * TodoMVC: [diffs](https://github.com/dart-lang/sample-todomvc-polymer/compare/master...polymer-0.17-behaviors)
-* Stopwatch: [diffs](https://github.com/dart-lang/dart-tutorials-samples/compare/master...stopwatch)
-* Polymer-list: [diffs](https://github.com/dart-lang/dart-tutorials-samples/compare/master...polymer_list)
+* Tutorial examples [diffs](https://github.com/dart-lang/dart-tutorials-samples/compare/master...polymer-1.0)
 
 The rest of this page has details on the conversion of Stopwatch.
 
