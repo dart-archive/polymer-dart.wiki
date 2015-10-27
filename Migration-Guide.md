@@ -43,8 +43,7 @@ The index.dart file is not strictly needed, but is good practice. This kicks off
 ## tute_stopwatch.html
 
 1. Replace `<polymer-element>` tag with `<dom-module>`. See [Local DOM](local-dom).
-2. Move the `<style>` tag (9-17) outside of `<template>`.
-3. **Remove all white space, including newlines, between the `<div>/</div>` tags and the curly braces (20)**. See [Binding to text content](Data-Binding-Syntax#binding-to-text-content).
-4. Remove the curly braces around the stop, start, and reset functions (22,23,24).
+2. **Remove all white space, including newlines, between the `<div>/</div>` tags and the curly braces (20)**. See [Binding to text content](Data-Binding-Syntax#binding-to-text-content).
+3. Remove the curly braces around the stop, start, and reset functions (22,23,24).
 
 
