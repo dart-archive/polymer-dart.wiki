@@ -27,7 +27,7 @@ element_name.html:
 element_name.dart:
 
 ```dart
-@HtmlImport('element_name.html');
+@HtmlImport('element_name.html')
 library my_package.element_name;
     
 import 'package:polymer/polymer.dart';
