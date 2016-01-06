@@ -12,7 +12,7 @@ The stopwatch example demonstrates a simple stopwatch using Polymer dart. It was
 ## pubspec.yaml
 
 1. Change the polymer dependency to `^1.0.0` (5).
-2. Add dependencies for web_components (6), browser (7), and reflectable (8).
+2. Add dependencies for web_components (6), browser (7).
 3. Add a constraint on the Dart SDK (17).
 
 ## index.dart
