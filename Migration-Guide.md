@@ -13,10 +13,7 @@ The stopwatch example demonstrates a simple stopwatch using Polymer dart. It was
 
 1. Change the polymer dependency to `^1.0.0` (5).
 2. Add dependencies for web_components (6), browser (7), and reflectable (8).
-3. Replace the polymer transformer with the web_components (10) and reflectable (13) transformers.
-4. Add a constraint on the Dart SDK (17).
-5. Add dependency overrides (19). This will no longer be required once the "behaviors" branch of polymer-dart is merged
-   into the master branch.
+3. Add a constraint on the Dart SDK (17).
 
 ## index.dart
 
