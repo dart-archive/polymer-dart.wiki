@@ -42,22 +42,17 @@ Learn more at
 Get Polymer Dart from pub.dartlang.org,
 the Dart package hosting service.
 
-Edit your `pubspec.yaml` file
-to depend on the `polymer` package and
-use the `web_components` and `reflectable` transformers:
+Edit your `pubspec.yaml` file to depend on the `polymer` package and
+use the `polymer` transformer:
 
 ```yam;
 dependencies:
   polymer: ^1.0.0
   web_components: ^0.12.0
-  reflectable: ^0.3.0
 transformers:
-- web_components:
+- polymer:
     entry_points:
       - web/index.html
-- reflectable:
-    entry_points:
-      - web/index.dart
 ```
 
 Then, run `pub get` to download the package and link it into your app.
@@ -112,10 +107,8 @@ For example:
 
 ```yaml
 transformers:
-- web_components:
+- polymer:
     entry_points: web/index.html
-- reflectable:
-    entry_points: web/index.dart
 ```
 
 Run `pub build` from the root of your project to generate a `build`
