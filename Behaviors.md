@@ -16,8 +16,8 @@ class SuperElement extends PolymerElement with SuperBehavior {
 }
 ```
 
-Lifecycle callbacks are called on the element class first, then for each
-behavior in the order they are mixed in (left to right).
+Lifecycle callbacks are called for each behavior in the order they 
+are mixed in (left to right), and then the element class.
 
 All the regular mixin rules apply to behaviors.
 
