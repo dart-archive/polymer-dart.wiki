@@ -31,7 +31,7 @@ highlight_behavior.dart:
 
 ```dart
 @behavior
-abstract class HighlightBehavior {
+abstract class HighlightBehavior implements PolymerElement {
   @Property(notify: true, observer: 'highlightChanged')
   bool isHighlighted = false;
   
