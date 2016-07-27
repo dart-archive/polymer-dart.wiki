@@ -31,6 +31,8 @@ highlight_behavior.dart:
 
 ```dart
 @behavior
+// `implements PolymerElement` is optional here, it gives you access
+// to all the methods on `PolymerElement`.
 abstract class HighlightBehavior implements PolymerElement {
   @Property(notify: true, observer: 'highlightChanged')
   bool isHighlighted = false;
