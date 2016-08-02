@@ -89,6 +89,31 @@ _not_ `core-signal-newData`. To avoid confusion, always use lowercase event name
 {: .alert .alert-info } 
 
 
+## Custom event listeners
+
+If you want to do your own custom event listeners (using `on['some-event'].listen(...)`) then you will most likely need to call `convertToDart` on the event you receive in order to have access to all its properties. This is because any event fired from polymer (or the `fire` method) is actually a JS event. Remember that when setting up your own event listeners you will also need to clean them up, otherwise you will get memory leaks.
+
+```dart
+@PolymerRegister('x-custom')
+class XCustom extends PolymerElement {
+  XCustom.created() : super.created();
+
+  StreamSubscription _clickSubscription;
+  
+  attached() {
+    _clickSubscription = this.on['tap'].listen((e) {
+      e = convertToDart(e);
+      // Read things from `e`.
+    });
+  }
+
+  detached()  {
+    // Always cancel your event subscriptions!!!
+    _clickSubscription.cancel();
+  }
+}
+``` 
+
 ## Gesture events
 
 Polymer fires a custom "gesture" events for certain user
