@@ -23,7 +23,7 @@ As a consequence, the source code for a Polymer Dart app
 starts with a top directory containing a
 `pubspec.yaml` file and a `web` directory:
 
-![app/pubspec.yaml, app/web/index.html](https://www.dartlang.org/polymer/images/dir-simplest-structure.png)
+![app/pubspec.yaml, app/web/index.html](http://i.imgur.com/xlk4GVq.png)
 
 The `web` directory contains HTML files that are
 _entry points_—pages that users can visit.
