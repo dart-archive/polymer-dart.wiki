@@ -34,7 +34,7 @@ The `pubspec.yaml` file has metadata about the app,
 such as the pub packages that it depends on.
 
 Learn more at
-[Imports and Your App's Directory Structure](https://www.dartlang.org/polymer/app-directories.html).
+[Imports and Your App's Directory Structure](https://web.archive.org/web/20150703024342/https://www.dartlang.org/polymer/app-directories.html).
 
 <hr>
 ## Installing Polymer Dart
